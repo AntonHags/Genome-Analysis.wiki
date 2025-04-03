@@ -37,7 +37,7 @@ genome_analysis_project/
          - …fastq.gz
       - fastqc_raw
          - report.txt 
-      - fastq_trim
+      - fastqc_trim
          - report.txt
    - genome_assembly
       - assembly_software_settings
