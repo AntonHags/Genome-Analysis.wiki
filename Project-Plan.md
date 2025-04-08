@@ -4,7 +4,7 @@ Project Aim:
 
 The original research paper studies the mechanisms and characteristics that differ between the wildtype strain (R7) and mutant strains (HP126, DV3) of Streptomyces rimosus. Knowledge of these differences could lead to being able to produce more of the mutated version of the bacteria as this strain hyper-produces the important antibiotic oxytetracycline. The aim of my research is to try and replicate the article's results by attempting to compare the sequences and find the key differences leading to the mutated version being able to produce more of the antibiotic through the use of genomics, transcriptomics, differential expression and the comparison of synteny between the original strain of the bacteria (R7) and its mutated version (HP126).
 
-The data is provided in forms of the reference genome, DNA reads and RNA reads. The reference genome file consists of three genomes: R7 which is the wildtype genome, HP126 which is the mutated genome and DV3 which is the additional mutated genome. The DNA data for the short reads is one forward and one reverse strand for each strain and then three long reads for each strain. The RNA reads are three samples for each strain (R7, HP126, DV3). The reference genomes are in the .fasta file format while the DNA and RNA reads are in .fastq.gz format. 
+The data is provided in forms of the reference genome, DNA reads and RNA reads. The reference genome file consists of three genomes: R7 which is the wildtype genome, HP126 which is the mutated genome and DV3 which is the additional mutated genome. The DNA data for the short reads is one forward and one reverse strand for each strain and then one Nanopore long read for each strain. The RNA reads are three samples for each strain (R7, HP126, DV3). The reference genomes are in the .fasta file format while the DNA and RNA reads are in .fastq.gz format. 
 
 Analyses/Softwares:
 
@@ -14,7 +14,7 @@ These are the analyses that will be run during the project:
 - Assembly polishing with Illumina reads using Pilon
 - Assembly quality assessment.
 - Genome annotation using Prokka and eggNOGmapper
-- Mapping and counting RNA-seq reads, and analysing differential expression using BWA software
+- Mapping and counting RNA-seq reads, and analysing differential expression using DESeq2.
 - Comparisons between the hyper-producing mutant strain and the wild-type strain with transcriptomics and differential expression analysis.
 - Synteny comparison between the hyper-producing mutant strain with the wild-type genome through BLASTn.
 
