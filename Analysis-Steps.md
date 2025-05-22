@@ -13,7 +13,7 @@ The project started off with checking the raw data files to note down their name
 * SRR24413071_1.fastq.gz
 * SRR24413071_2.fastq.gz
 
-With the location of these files written down it’s now possible to perform a quality control check using FastQC to be able to check the quality of our data before we trim it in hopes of improving them. The raw data files (Illumina reads) were checked to check the amount of total sequences, sequence length and GC percentage as seen in table 1 and 2.
+With the location of these files written down it’s now possible to perform a quality control check using FastQC to be able to check the quality of our data before we trim it in hopes of improving them. The raw data files (Illumina reads) were controlled to check the amount of total sequences, sequence length and GC percentage as seen in table 1 and 2.
 
 ![image](https://github.com/user-attachments/assets/3daf5a8f-ac09-4179-9373-11ffb1b4e252)
 ![image](https://github.com/user-attachments/assets/a77aa212-080a-44e2-bc47-fab3d70a9fb9)
