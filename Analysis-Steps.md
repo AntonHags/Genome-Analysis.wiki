@@ -34,8 +34,6 @@ done
 
 _Figure 1: Per Base Sequence Quality of the Untrimmed SRR24413065_1.fastq.gz (above) versus the Trimmed SRR24413065_1.fastq.gz (below)._
 
-Looking at Figure 1 showing the Per Base Sequence Quality between the untrimmed and trimmed sequences there is a clear improvement.
-
 # Genome assembly of Nanopore reads using Flye
 Using the Nanopore long reads for the R7 wildtype strain SRR24413072.fastq.gz and the mutated strain HP126 SRR24413066.fastq.gz and the Flye module a de novo assembly could be performed. 
 
