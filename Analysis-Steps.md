@@ -109,8 +109,8 @@ This was accomplished by again using bwa and samtools but now also using the RNA
 
 Example code:
 
- for STRAIN in R7 HP126; do
-    mkdir -p "$OUTDIR/$STRAIN"
+    for STRAIN in R7 HP126; do
+        mkdir -p "$OUTDIR/$STRAIN"
 
     for SAMPLE in ${SAMPLES[$STRAIN]}; do
         READ1="$READDIR/${SAMPLE}_1.fastq.gz"
@@ -125,7 +125,7 @@ Example code:
 
         samtools index "$OUTBAM"
     done
-done
+    done
 
 ## Read Counting
 After the mapping of RNA reads has been done featurecounts can be used to find out information about the genes and their expression and how it relates to different genomic features. For this the annotated .gff R7 file and the .bam files from the previous mapping step was needed. 
