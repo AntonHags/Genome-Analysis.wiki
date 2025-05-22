@@ -109,7 +109,7 @@ This was accomplished by again using bwa and samtools but now also using the RNA
 
 Example code:
 
-for STRAIN in R7 HP126; do
+ for STRAIN in R7 HP126; do
     mkdir -p "$OUTDIR/$STRAIN"
 
     for SAMPLE in ${SAMPLES[$STRAIN]}; do
