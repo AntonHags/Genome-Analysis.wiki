@@ -171,17 +171,17 @@ After the mapping of RNA reads has been done featurecounts can be used to find o
 
 Example code:
 
-featureCounts -a R7.gff \
-              -o $OUTDIR/R7_counts.txt \
-              -t CDS \
-              -g locus_tag \
-              -s 0 \
-              -T 2 -p \
-              *.bam
+`featureCounts -a R7.gff \`
+              `-o $OUTDIR/R7_counts.txt \`
+              `-t CDS \`
+              `-g locus_tag \`
+              `-s 0 \`
+              `-T 2 -p \`
+              `*.bam`
 
 ![image](https://github.com/user-attachments/assets/d8374014-9555-44b7-a569-9db2467e7726)
 
-_Figure 6: Featurecounts output summary compared to the different replicates_
+_Figure 7: Featurecounts output summary compared to the different replicates_
 
 ## Expression Analysis
 Using RStudio and a custom script implementing DESeq2 plots could be made and some concrete results for the differences in gene expressions between the two strains could be obtained. The following were the libraries used in the RStudio code for creating the plots.
@@ -193,7 +193,7 @@ Using RStudio and a custom script implementing DESeq2 plots could be made and so
 `library(RColorBrewer)`
 `library(EnhancedVolcano)`
 
-The featurecounts read counts .txt file from the last step was read in and customised to only select Geneid, counts and converting the values to integers.
+The full featurecounts read counts .txt file from the last step was read in and customised to only select Geneid, counts and converting the values to integers.
 
 `count_data <- df %>%`
 
@@ -233,23 +233,23 @@ With the data being cleaned DESeq could be run for differential expression resul
 
 `dds <- DESeq(dds)`
 
-The volcano plot shown in figure 7 shows the different genes that differ in expression between the two strains. Dots to the left of 0 on the x-axis show genes that are highly expressed in the R7 strain but not in the mutated HP126 strain and vice versa for dots higher than 0 on the x-axis. Genes that appear higher on the y-axis represent higher significance than those with lower values on the y-axis. 
+The volcano plot shown in figure 8 shows the different genes that differ in expression between the two strains. Dots to the left of 0 on the x-axis show genes that are highly expressed in the R7 strain but not in the mutated HP126 strain and vice versa for dots higher than 0 on the x-axis. Genes that appear higher on the y-axis represent higher significance than those with lower values on the y-axis. 
 
 ![Most Significant DE Genes HP126 vs R7](https://github.com/user-attachments/assets/c7519287-adf9-4246-8f15-c0c5af236a2e)
 
-_Figure 7: Volcano plot showing the most significantly expressed genes between the two strains_
+_Figure 8: Volcano plot showing the most significantly expressed genes between the two strains_
 
-The PCA plot in figure 8 shows a clear difference in the gene expressions between the two strains. The x-axis includes 99% of the variance in the data meaning basically all of the differences between the strains is shown by looking at this axis. The plot reinforces the idea that there is a clear difference in how some of the genes are expressed between the two strains. When looking at both graphs it could be theorised that the significantly expressed genes in the volcano plot are what leads to the PCA plot result. 
+The PCA plot in figure 9 shows a clear difference in the gene expressions between the two strains. The x-axis includes 99% of the variance in the data meaning basically all of the differences between the strains is shown by looking at this axis. The plot reinforces the idea that there is a clear difference in how some of the genes are expressed between the two strains. When looking at both graphs it could be theorised that the significantly expressed genes in the volcano plot are what leads to the PCA plot result. 
 
 ![PCA Plot](https://github.com/user-attachments/assets/4eb7289d-b6fa-4952-8f5c-639d71397ac7)
 
-_Figure 8: PCA plot capturing 99% variance on the x-axis and 0% on the y-axis_
+_Figure 9: PCA plot capturing 99% variance on the x-axis and 0% on the y-axis_
 
-The heatmap in figure 9 shows the top 50 genes that are differently expressed between the two strains. The rows represent the different genes with hypothetical proteins having an unknown function. The redder the shade of a specific cell the more upregulated the gene is, meaning it has a higher expression while the opposite is true if the cell is a darker shade of blue. Looking at the genes that have a known function and how upregulated or downregulated they are a conclusion can be drawn on why there is a difference in production of oxytetracycline between the two strains. 
+The heatmap in figure 10 shows the top 50 genes that are differently expressed between the two strains. The rows represent the different genes with hypothetical proteins having an unknown function. The redder the shade of a specific cell the more upregulated the gene is, meaning it has a higher expression while the opposite is true if the cell is a darker shade of blue. Looking at the genes that have a known function and how upregulated or downregulated they are a conclusion can be drawn on why there is a difference in production of oxytetracycline between the two strains. 
 
 ![Heatmap](https://github.com/user-attachments/assets/a2f4ffdc-8ffa-4944-8288-adc2a3d41c42)
 
-_Figure 9: Heatmap showing the top 50 differently expressed genes between the two strains_
+_Figure 10: Heatmap showing the top 50 differently expressed genes between the two strains_
 
 # Interpretation
 In the article their results show that the mutated HP126 strain had larger amounts of acetyl-CoA and malonyl Coa, increased oxytetracycline production and a more streamlined morphology compared to the wildtype R7 strain. They also mention that oxytetracylcine synthesis is linked to polyketide synthase. The hyperproducing strain could then be used as a more effective producer of the antibiotic bhimamycin.
