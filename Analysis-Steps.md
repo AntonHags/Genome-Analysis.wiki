@@ -263,5 +263,5 @@ The volcano plot produced as a result of the differential expression analysis sh
 This replicates the article's findings where the genomic rearrangements and differences in differential gene expression in the pathways responsible for
 polyketide and CoA metabolism are the reasons for the HP126 strain being a more efficient producer of oxytetracycline contributing to its more effective production of the antibiotic. 
 
-# Future Imrpovements
+# Future Improvements
 If the project were to be done again I would've opted for also comparing the R7 and HP126 sequences with the mutated DV3 sequence to try and find more differences or to see if the same differences can be found between R7/HP126 as with R7/DV3 and even HP126/DV3. I would've also liked to improve the featurecounts output that had a quite large percentage of Unassigned_NoFeatures. I think a lot of the code could've been improved upon as well as the parameters used in some of the steps. Doing that would've probably resulted in cleaner assemblies and have made it easier to find the key differences as with the current results some of them could be skewed because of artefacts or mistakes made in previous steps.
